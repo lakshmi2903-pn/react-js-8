@@ -1,0 +1,32 @@
+.menu-item {
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  gap: 10px;
+}
+
+/* This styles the currently selected item */
+.menu-item.active {
+  background-color: #e0e7ff;
+  color: #4338ca;
+  border-left: 4px solid #4338ca;
+  font-weight: bold;
+}
+.sidebar-content {
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s ease;
+}
+
+/* When the parent has the "open" class, show the content */
+.open > .sidebar-content {
+  height: auto;
+}
+
+.sidebar-title {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 10px;
+}
